@@ -28,7 +28,3 @@
   <a href="https://scholar.google.com/citations?user=cML0OzIAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/zakaria-bouafia-6436131a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2"></a>
 </p>
-
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=bouafiaz&amp;style=flat-square&amp;color=brightgreen">
-</p>
